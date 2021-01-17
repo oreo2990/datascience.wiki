@@ -25,7 +25,7 @@
 
 ## 人工知能は目的に最適な手段か？
 ![memo2](https://user-images.githubusercontent.com/74302915/104843663-1f555680-590f-11eb-8c1e-c060eb577ac3.png)
-![memo3]()
+![memo3](https://user-images.githubusercontent.com/74302915/104843714-68a5a600-590f-11eb-8d48-2e484fd0fc9f.png)
 
 ## 探索的データ解析とは？
 * 探索的データ解析→データを見て辿り着くもの
