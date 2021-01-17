@@ -18,7 +18,7 @@
 ￼* 機械→コンピューター、学習→分けるという処理
 * **データサイエンスは、データを分けて、目的に対して正しい判断をすること**
 ![memo4](https://user-images.githubusercontent.com/74302915/104843750-97238100-590f-11eb-9f00-25c0f0bb2214.png)
-![memo5]()
+![memo5](https://user-images.githubusercontent.com/74302915/104843786-c2a66b80-590f-11eb-9495-14b1d15740d9.png)
 ![memo6]()
 ![memo7]()
 
