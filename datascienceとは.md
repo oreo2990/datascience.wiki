@@ -20,7 +20,7 @@
 ![memo4](https://user-images.githubusercontent.com/74302915/104843750-97238100-590f-11eb-9f00-25c0f0bb2214.png)
 ![memo5](https://user-images.githubusercontent.com/74302915/104843786-c2a66b80-590f-11eb-9495-14b1d15740d9.png)
 ![memo6](https://user-images.githubusercontent.com/74302915/104843801-dfdb3a00-590f-11eb-8850-46ae09f76ad8.png)
-![memo7]()
+![memo7](https://user-images.githubusercontent.com/74302915/104843855-14e78c80-5910-11eb-9508-bc5598aafb28.png)
 
 
 ## 人工知能は目的に最適な手段か？
