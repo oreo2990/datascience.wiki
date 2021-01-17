@@ -1,1 +1,1 @@
-Welcome to the datascience wiki!
+データサイエンス関連のメモ、分析の結果を書いています（他のwikiをご覧ください）。
